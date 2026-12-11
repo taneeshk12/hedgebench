@@ -4,6 +4,7 @@
 on simulated and real market data.**
 
 [![tests](https://github.com/taneeshk12/hedgebench/actions/workflows/ci.yml/badge.svg)](https://github.com/taneeshk12/hedgebench/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/hedgebench)](https://pypi.org/project/hedgebench/)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -34,7 +35,7 @@ Score: **CVaR 95%**, the average loss in the worst 5% of test episodes, per opti
 | `spy-real` | 11.64 ❌ | 5.76 | **5.59** | 5.70 |
 | `btc-options-real` | 25.56 ❌ | **2.12** | 2.25 | 3.78 |
 
-Full tables, with intervals, mean P&L and trading costs: **[LEADERBOARD.md](LEADERBOARD.md)**
+Full tables, with intervals, mean P&L and trading costs: **[LEADERBOARD.md](https://github.com/taneeshk12/hedgebench/blob/main/LEADERBOARD.md)**
 
 ### What the baselines show
 - **In simulation, learning works.** The deep hedger significantly beats Black-Scholes in all
@@ -48,12 +49,18 @@ Full tables, with intervals, mean P&L and trading costs: **[LEADERBOARD.md](LEAD
 ## Quick start
 
 ```bash
-git clone https://github.com/taneeshk12/hedgebench && cd hedgebench
-pip install -e ".[deep,real]"           # torch for the deep baseline, yfinance for SPY
+pip install "hedgebench[deep,real]"     # torch for the deep baseline, yfinance for SPY
 
 hedgebench list
 hedgebench run bates-cost --policy black-scholes
 hedgebench run bates-cost --policy examples/my_policy.py:LazyDelta
+```
+
+To run the examples or reproduce the leaderboard, work from a clone instead:
+
+```bash
+git clone https://github.com/taneeshk12/hedgebench && cd hedgebench
+pip install -e ".[deep,real,dev]"
 ```
 
 ### Write a policy
@@ -113,7 +120,7 @@ day for 30 days, paying a proportional cost on every trade.
 ## Submit a result
 
 Run your policy, then open a pull request with the result JSON and your code. See
-**[CONTRIBUTING.md](CONTRIBUTING.md)**. Rules in short: no tuning on the test set, train real-data
+**[CONTRIBUTING.md](https://github.com/taneeshk12/hedgebench/blob/main/CONTRIBUTING.md)**. Rules in short: no tuning on the test set, train real-data
 tasks only on their training period, and say how many variants you tried.
 
 ## Roadmap

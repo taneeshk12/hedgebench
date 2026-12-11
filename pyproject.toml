@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,16 +7,28 @@ name = "hedgebench"
 version = "0.1.0"
 description = "A reproducible benchmark for option hedging strategies, from Black-Scholes to deep hedging, on simulated and real market data"
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Taneeshk Patel" }]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0"]
 keywords = ["quantitative finance", "options", "hedging", "deep hedging", "benchmark", "reinforcement learning"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Financial and Insurance Industry",
   "Topic :: Office/Business :: Financial :: Investment",
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
+
+[project.urls]
+Homepage = "https://github.com/taneeshk12/hedgebench"
+Repository = "https://github.com/taneeshk12/hedgebench"
+Issues = "https://github.com/taneeshk12/hedgebench/issues"
+Leaderboard = "https://github.com/taneeshk12/hedgebench/blob/main/LEADERBOARD.md"
 
 [project.optional-dependencies]
 deep = ["torch>=2.0"]
