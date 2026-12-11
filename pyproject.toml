@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hedgebench"
+name = "pyhedgebench"
 version = "0.1.0"
 description = "A reproducible benchmark for option hedging strategies, from Black-Scholes to deep hedging, on simulated and real market data"
 readme = "README.md"

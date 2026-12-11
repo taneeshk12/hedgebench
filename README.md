@@ -4,7 +4,7 @@
 on simulated and real market data.**
 
 [![tests](https://github.com/taneeshk12/hedgebench/actions/workflows/ci.yml/badge.svg)](https://github.com/taneeshk12/hedgebench/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/hedgebench)](https://pypi.org/project/hedgebench/)
+[![PyPI](https://img.shields.io/pypi/v/pyhedgebench)](https://pypi.org/project/pyhedgebench/)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -48,8 +48,10 @@ Full tables, with intervals, mean P&L and trading costs: **[LEADERBOARD.md](http
 
 ## Quick start
 
+On PyPI the package is called `pyhedgebench`; in Python you still `import hedgebench`.
+
 ```bash
-pip install "hedgebench[deep,real]"     # torch for the deep baseline, yfinance for SPY
+pip install "pyhedgebench[deep,real]"   # torch for the deep baseline, yfinance for SPY
 
 hedgebench list
 hedgebench run bates-cost --policy black-scholes

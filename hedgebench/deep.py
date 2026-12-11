@@ -1,4 +1,4 @@
-"""Deep hedging baseline (Buehler et al. 2019), in PyTorch: `pip install hedgebench[deep]`.
+"""Deep hedging baseline (Buehler et al. 2019), in PyTorch: `pip install pyhedgebench[deep]`.
 
 A feed-forward network maps (time left, log-moneyness, current vol, current position)
 to the next position, trained to minimise CVaR of the hedging P&L on simulated
